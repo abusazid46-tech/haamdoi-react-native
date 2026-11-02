@@ -1,24 +1,35 @@
 {
   "expo": {
-    "name": "haamdoi-react-native",
-    "slug": "haamdoi-react-native",
+    "name": "Haamdoi Organic",
+    "slug": "haamdoi-organic",
+    "owner": "aruz6",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FAF8F4"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.haamdoiorganic.app"
     },
     "android": {
+      "package": "com.haamdoiorganic.app",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "backgroundColor": "#FAF8F4",
+        "foregroundImage": "./assets/icon.png"
       }
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "53e39552-014a-4103-9748-221754483a59"
+      }
     }
   }
 }
